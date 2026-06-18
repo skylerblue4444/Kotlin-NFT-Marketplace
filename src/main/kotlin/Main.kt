@@ -1,0 +1,1 @@
+fun main() {\n    println("Starting Kotlin-NFT-Marketplace service...")\n}\n
